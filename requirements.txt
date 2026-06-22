@@ -1,6 +1,6 @@
 ipykernel>=7.2.0
 hmmlearn>=0.3.3
-jupyterlab>=4.5.7
+jupyterlab>=4.5.9
 lightgbm>=4.6.0
 lightning>=2.6.1
 matplotlib>=3.10.9
